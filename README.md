@@ -27,7 +27,7 @@ No other plugin dependencies. Tested with the latest stable OctoberCMS build 420
 ## Installation
 
 1. Install plugin [VojtaSvoboda.Reservations](http://octobercms.com/plugin/vojtasvoboda-reservations)
-2. Insert reservation form component to your page. Be sure you have jQuery loaded!
+2. Insert the reservation form component into your page. Be sure you have **jQuery (>= 3.4.0, 3.x)** loaded!
 
 ## Returning Customers
 
