@@ -49,14 +49,14 @@
     "phantomjs": "^1.9.7-5",
     "zlib-browserify": "0.0.3"
   },
-  "version": "3.5.6",
-  "_release": "3.5.6",
+  "version": "3.6.4",
+  "_release": "3.6.4",
   "_resolution": {
     "type": "version",
-    "tag": "3.5.6",
-    "commit": "b704a8a8a19df24481f8291dd3e6c008501f04f1"
+    "tag": "3.6.4",
+    "commit": "c5233dcd40e0ae115b1205ad2dc5ed29b7783035"
   },
   "_source": "https://github.com/amsul/pickadate.js.git",
-  "_target": "~3.5.6",
+  "_target": "~3.6.4",
   "_originalSource": "pickadate"
 }

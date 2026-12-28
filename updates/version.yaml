@@ -28,3 +28,4 @@
 1.1.10:
     - Update statuses sort order column from boolean to smallInt
     - update_statuses_sort_order_column.php
+1.1.11: Update pickadate to 3.6.4 and jQuery to 3.8.0.
